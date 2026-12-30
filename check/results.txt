@@ -1,0 +1,17 @@
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built EveryPrime (13s)
+warning: EveryPrime.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: EveryPrime.lean:1368:0: 'exists_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EveryPrime.lean:1369:0: 'every_prime_is_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EveryPrime.lean:1370:0: 'question_47' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EveryPrime.lean:1371:0: 'question_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EveryPrime.lean:1372:0: 'question_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EveryPrime.lean:1373:0: 'question_54' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran EveryPrime:irArts
+warning: EveryPrime.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 19374 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
